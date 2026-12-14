@@ -89,7 +89,9 @@ The collection includes GET, POST, PUT, PATCH, and DELETE examples with assertio
 
 ## Author
 
-Add your name and professional contact details here if you want to make them public. Never publish passwords, private tokens, or personal documents in this repository.
+QA Tester | Manual Testing | API Testing | Postman
+
+GitHub: https://github.com/MelikeAbliz
 
 
 ## API Testing Results
@@ -103,3 +105,4 @@ Add your name and professional contact details here if you want to make them pub
 
 All 21 automated API assertions passed
 successfully in the Postman Collection Runner.
+![Postman Test Results](postman-test-results.png)
