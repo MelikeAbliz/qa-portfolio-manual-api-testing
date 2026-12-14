@@ -90,3 +90,16 @@ The collection includes GET, POST, PUT, PATCH, and DELETE examples with assertio
 ## Author
 
 Add your name and professional contact details here if you want to make them public. Never publish passwords, private tokens, or personal documents in this repository.
+
+
+## API Testing Results
+
+- API: JSONPlaceholder
+- Tool: Postman
+- Total Tests: 21
+- Passed: 21
+- Failed: 0
+- Success Rate: 100%
+
+All 21 automated API assertions passed
+successfully in the Postman Collection Runner.
